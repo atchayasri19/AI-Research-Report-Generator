@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain
+langchain-google-genai
+google-genai
+python-dotenv
+tavily-python
+pandas
+reportlab
+python-docx
